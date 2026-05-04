@@ -1,0 +1,356 @@
+# Copyright (C) 2026 LMS Courses Table
+# This file is distributed under the same license as the LMS Courses Table plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: LMS Courses Table 5.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/your-username/barakat-courses-table-tutor-lms\n"
+"POT-Creation-Date: 2026-04-25\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Generator: WP-CLI 2.x\n"
+"X-Domain: barakat-courses-table-tutor-lms\n"
+
+#. Plugin Name of the plugin
+msgid "LMS Courses Table"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://github.com/your-username/barakat-courses-table-tutor-lms"
+msgstr ""
+
+#. Description of the plugin
+msgid "Displays Tutor LMS courses in a filterable Arabic table with category tabs, online/offline toggle, search, and pagination."
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "LMS Courses Table Settings"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Courses Table"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Settings saved successfully!"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Display Settings"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Rows per page"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Sort by"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Publish date"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Name"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Start date"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Descending"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Ascending"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Show search"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Show online / offline toggle"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Show category tabs"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Show available seats"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Show price"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Show enrolled students"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Show course level"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Show course duration"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "\"Course full\" label"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Course is full"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Primary color"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Accent color"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Registration page URL"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Leave empty to use the course URL"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Tutor LMS Settings"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Category taxonomy"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Default:"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Start date meta key"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Start time meta key"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "End time meta key"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Delivery mode meta key"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Expected values:"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Max students meta key"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Price meta key"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Enrolled students meta key"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Level meta key"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Duration meta key"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Cache"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Enable cache"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Yes (faster page load)"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Cache duration (hours)"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Shortcode:"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Save Settings"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Yes"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Tutor LMS is not active or not installed."
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "corresponding to"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Beginner"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Intermediate"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Advanced"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Saturday"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Sunday"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Monday"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Tuesday"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Wednesday"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Thursday"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Friday"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "Free"
+msgstr ""
+
+#: barakat-courses-table-tutor-lms.php
+msgid "EGP"
+msgstr ""
+
+#: templates/table.php
+msgid "All"
+msgstr ""
+
+#: templates/table.php
+msgid "In-person"
+msgstr ""
+
+#: templates/table.php
+msgid "Online"
+msgstr ""
+
+#: templates/table.php
+msgid "Course name"
+msgstr ""
+
+#: templates/table.php
+msgid "Type here..."
+msgstr ""
+
+#: templates/table.php
+msgid "Course"
+msgstr ""
+
+#: templates/table.php
+msgid "Start time"
+msgstr ""
+
+#: templates/table.php
+msgid "Price"
+msgstr ""
+
+#: templates/table.php
+msgid "Students"
+msgstr ""
+
+#: templates/table.php
+msgid "Seats"
+msgstr ""
+
+#: templates/table.php
+msgid "Level"
+msgstr ""
+
+#: templates/table.php
+msgid "Duration"
+msgstr ""
+
+#: templates/table.php
+msgid "Details"
+msgstr ""
+
+#: templates/table.php
+msgid "Register"
+msgstr ""
+
+#: templates/table.php
+msgid "No courses available at the moment"
+msgstr ""
+
+#: templates/table.php
+msgid "View details"
+msgstr ""
+
+#: templates/table.php
+msgid "Send registration request"
+msgstr ""
+
+#. Plural form
+#: templates/table.php
+msgid "%d seat"
+msgid_plural "%d seats"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/script.js
+msgid "No matching courses found"
+msgstr ""
+
+#: assets/script.js
+msgid "of"
+msgstr ""
+
+#: assets/script.js
+msgid "Previous"
+msgstr ""
+
+#: assets/script.js
+msgid "Next"
+msgstr ""
